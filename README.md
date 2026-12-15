@@ -4,16 +4,14 @@ This project explores the data analyst job market using SQL. It looks at top-pay
 The SQL queries are organised into three folders:
 
 The first folder is Luke Barousse's Course content.
-1. [SQL Course queries](/sql_load/project_sql/)
+1. [SQL Course queries](/project_sql/)
 
 I also performed additional analysis on the dataset, which includes-
 
-2. [Primary Analysis](/sql_load/primary_analysis/)
-3. [Extended Analysis](/sql_load/extended_analysis/)
+2. [Primary Analysis](/primary_analysis/)
+3. [Extended Analysis](/extended_analysis/)
 
-2. [Primary Analysis](/sql_load/primary_analysis/)
-
-This project uses a dataset offered by Luke Barousse and his team. This dataset was part of a course he was offering. The [project_sql](/sql_load/project_sql/) folder contains SQL queries that answer questions from the course. I went further and perfomed a [Primary Analysis](/sql_load/primary_analysis/) and [Extended Analysis](/sql_load/extended_analysis/) to further derive insights and answer more questions.
+This project uses a dataset offered by Luke Barousse and his team. This dataset was part of a course he was offering. The [project_sql](/project_sql/) folder contains SQL queries that answer questions from the course. I went further and perfomed a [Primary Analysis](primary_analysis/) and [Extended Analysis](extended_analysis/) to further derive insights and answer more questions.
 
 # Background
 I was looking for a good dataset for a SQL project. Thats when I came across Luke's course. His course dataset seemed perfect for generating insights as he had real life job data. I completed the course content and found myself going a few steps further to write more queries.
