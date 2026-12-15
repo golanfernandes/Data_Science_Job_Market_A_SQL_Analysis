@@ -47,7 +47,7 @@ My harder, multi-step questions. I use multi-table joins, CTEs and window functi
 
 ## SQL Course Queries
 ### 1. Top Paying Data Analyst Jobs
-The name 
+To identify the highest paying roles, I filtered data analyst positions by average yearly salary, and location, focussing on remote jobs.
 
 ```SQL
 SELECT 
