@@ -1,3 +1,11 @@
+/*
+What are the most optimal skills to learn (aka it is high demand and a high paying skill)
+
+Identify skills in high demand and associated with high average salaries for Data Analyst roles
+Concentrates on remote positions with specified salaries
+Why? Targets skills tha offer job security (high demand) and financial benefits (high salaries), offering strategic insights for career development in data analysis
+*/
+
 WITH skills_demand AS (
     SELECT
         skills_dim.skill_id,
