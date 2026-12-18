@@ -1,5 +1,5 @@
 /*
-Question: What are the top paying data analyst jobs?
+Question 1: What are the top paying data analyst jobs?
 - Identify the top 10 highest paying Data Analyst roles that are available remotly.
 - Focus on the job postings with specified salaries (remove nulls)
 - Why? Highlight the top paying oppertunities for Data Analysts, offering insights in to employment oppertunities.

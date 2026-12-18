@@ -1,5 +1,5 @@
 /*
-Question: What skills are required for the top paying data analyst jobs?
+Question 2: What skills are required for the top paying data analyst jobs?
 - Use the top 10 highest paying Data Analyst jobs from the first query.
 - Add the specific skills for these roles.
 - Why? It provides a detailed look at which high paying jobs demand certain skills, helping job seekers understand to develop that align with top salaries

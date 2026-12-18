@@ -1,4 +1,4 @@
--- Q1) How many job postings are in the dataset for each job title? Sort from most to fewest.
+-- Q1) What are the most popular Data job titles? Sort from most to fewest.
 
 SELECT 
     job_title_short,

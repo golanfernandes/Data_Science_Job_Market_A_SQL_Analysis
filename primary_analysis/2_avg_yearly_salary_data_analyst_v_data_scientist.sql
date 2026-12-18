@@ -1,4 +1,4 @@
--- Q2) What is the average salary_year_avg for Data Analyst jobs, and how does it compare with Data Scientist jobs?
+-- Q2) What is the average yearly salary for Data Analyst jobs, and how does it compare with Data Scientist jobs?
 
 SELECT 
     job_title_short,

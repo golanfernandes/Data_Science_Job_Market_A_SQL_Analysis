@@ -1,5 +1,5 @@
 /*
-What are the top paying skills based on salary?
+Question 4: What are the top paying skills based on salary?
 - Look at the average salary associated with each skill for Data Analyst positions
 - Focusses on roles with specified salaries, regardless of location
 - Why? It reveals how different skills impact salary level for Data Analysts and helps identify the most financially rewarding skills to acquire or improve.
