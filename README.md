@@ -1,4 +1,4 @@
-# Introduction
+# Introduction JPG le male le parfum
 This project explores the data analyst job market using SQL. It looks at top-paying roles, the skills those roles ask for, and which skills combine high demand with high pay. The goal is to show practical SQL skills: joins, CTEs, aggregations, filtering and clear, reproducible analysis.
 
 The SQL queries are organised into three folders:
