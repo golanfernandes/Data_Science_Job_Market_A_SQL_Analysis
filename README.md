@@ -23,6 +23,9 @@ I used Git and Github to showcase my project to the public. I would like to than
 # The Analysis
 Each query for this project is aimed at investigating speciffic aspects of the data analyst job market. To showcase my SQL insights, I have placed my work (primary and extended analysis) ahead of Luke's course queries in this analysis section. Luke I hope you dont mind!
 
+The following diagram is the schema of the database:
+![database_schema](/assets/other_assets/database_schema.png)
+
 ## Primary Analysis
 This is a folder for my foundational queries. I answer simple questions straight from the tables using filtering, grouping, sorting and basic aggregates, with no complicated joins, CTEs or window functions.
 
