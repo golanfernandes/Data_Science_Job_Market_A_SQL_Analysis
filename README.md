@@ -13,6 +13,8 @@ I also performed additional analysis on the dataset, which includes-
 
 This project uses a dataset offered by Luke Barousse and his team. This dataset was part of a course he was offering. The [project_sql](/project_sql/) folder contains SQL queries that answer questions from the course. I went further and perfomed a [Primary Analysis](primary_analysis/) and [Extended Analysis](extended_analysis/) to further derive insights and answer more questions.
 
+I concluded the project by building an [interactive dashboard](/assets/other_assets/data_job_market_interactive_dashboard.html) and [Powerpoint presentation](/assets/other_assets/Data_Analyst_Job_Market_Insights.pptx) to visualise my insights.
+
 # Background
 I was looking for a good dataset for a SQL project. Thats when I came across Luke's course. His course dataset seemed perfect for generating insights as he had real life job data. I completed the course content and found myself going a few steps further to write more queries.
 
